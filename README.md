@@ -1,0 +1,1 @@
+# acutisapp-privacypolitic.github.io
